@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plant Watering Schedule Printable — Free Houseplant Watering Chart | LeafLedger</title><meta name="description" content="Make a free printable plant watering schedule. Add plants, watering frequency and last-watered dates — next due dates calculate automatically. Print, PDF or PNG.">
+<meta name="keywords" content="plant watering schedule printable, houseplant watering chart, plant watering tracker"><link rel="canonical" href="https://huain12.github.io/plant-watering-schedule/">
+<meta property="og:type" content="website"><meta property="og:title" content="Plant Watering Schedule Printable — Free Houseplant Watering Chart | LeafLedger">
+<meta property="og:description" content="Make a free printable plant watering schedule. Add plants, watering frequency and last-watered dates — next due dates calculate automatically. Print, PDF or PNG."><meta property="og:url" content="https://huain12.github.io/plant-watering-schedule/">
+<meta property="og:image" content="https://huain12.github.io/plant-watering-schedule/og-image.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Plant Watering Schedule Printable — Free Houseplant Watering Chart | LeafLedger"><meta name="twitter:description" content="Make a free printable plant watering schedule. Add plants, watering frequency and last-watered dates — next due dates calculate automatically. Print, PDF or PNG.">
+<meta name="theme-color" content="#2f6b3a"><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Plant Watering Schedule Printable — Free Houseplant Watering Chart | LeafLedger","url":"https://huain12.github.io/plant-watering-schedule/","description":"Make a free printable plant watering schedule. Add plants, watering frequency and last-watered dates — next due dates calculate automatically. Print, PDF or PNG."}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+</head><body><header class="site-head"><a class="brand" href="index.html"><span class="leaf">❦</span> Leaf<span>Ledger</span></a>
+<nav><a href="index.html">Schedule Maker</a><a href="how-to.html">How to Use</a><a href="houseplant-watering-chart.html">Watering Chart</a><a href="plant-care-tracker.html">Care Tracker</a><a href="watering-reminder.html">Reminder Chart</a></nav><button id="themeToggle" class="ghost" type="button">Dark</button></header><main class="wrap">
+<section class="hero"><p class="kicker">Free printable · No sign-up</p>
+<h1>Plant Watering Schedule Printable</h1>
+<p class="lede">Add your plants, how often each one drinks, and when you last watered it. LeafLedger works out the next due date for every plant, flags anything overdue, and turns it into a clean printable chart for the fridge or greenhouse wall.</p></section>
+<div class="ad-row"><div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div></div>
+<section class="tool" aria-label="Watering schedule maker">
+<div class="controls">
+<label>Chart title<input id="chartTitle" value="My Plant Watering Schedule"></label>
+<label>Owner / home<input id="owner" placeholder="e.g. The Ahmeds' jungle"></label>
+<label>Theme<select id="themeSel">
+<option value="fern">Fern Green</option><option value="terracotta">Terracotta</option>
+<option value="sage">Sage</option><option value="ocean">Ocean</option><option value="plum">Plum</option></select></label>
+<label>Paper<select id="paperSel"><option value="letter">US Letter</option><option value="a4">A4</option></select></label>
+<label>Sort by<select id="sortSel"><option value="due">Next due date</option><option value="name">Plant name</option><option value="added">As added</option></select></label>
+</div>
+<div class="presets"><span>Quick add:</span>
+<button type="button" class="chip" data-preset="Monstera|7">Monstera · 7d</button>
+<button type="button" class="chip" data-preset="Snake Plant|14">Snake Plant · 14d</button>
+<button type="button" class="chip" data-preset="Pothos|7">Pothos · 7d</button>
+<button type="button" class="chip" data-preset="Fiddle Leaf Fig|7">Fiddle Leaf · 7d</button>
+<button type="button" class="chip" data-preset="Succulent|21">Succulent · 21d</button>
+<button type="button" class="chip" data-preset="Peace Lily|5">Peace Lily · 5d</button>
+<button type="button" class="chip" data-preset="Boston Fern|3">Boston Fern · 3d</button>
+<button type="button" class="chip" data-preset="ZZ Plant|21">ZZ Plant · 21d</button>
+<button type="button" class="chip alt" id="sampleBtn">Load sample jungle</button>
+<button type="button" class="chip alt" id="clearBtn">Clear all</button></div>
+<div class="table-wrap"><table id="plantTable"><thead><tr>
+<th>Plant</th><th>Location</th><th>Every (days)</th><th>Last watered</th><th>Next due</th><th>Status</th><th>Notes / light</th><th></th>
+</tr></thead><tbody id="plantBody"></tbody></table></div>
+<button type="button" id="addBtn" class="primary">+ Add plant</button>
+<p id="summary" class="summary" role="status"></p>
+<div class="preview-box"><canvas id="preview" width="1100" height="850"></canvas></div>
+<div class="actions">
+<button type="button" id="printBtn" class="primary">Print chart</button>
+<button type="button" id="pdfBtn">Download PDF</button>
+<button type="button" id="pngBtn">Download PNG</button></div>
+<p class="small">Downloads are free. One ad opens first, then your download button activates. Your plant list is saved only in this browser.</p>
+</section>
+<div class="ad-row"><div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div></div>
+<section class="prose"><h2>How the schedule works</h2>
+<p>Each plant gets a watering rhythm in days — a thirsty Boston fern might drink every 3 days, while a snake plant is happy every 14. Enter the date you last watered, and the chart adds the rhythm to find the next due date. Plants past due are flagged <strong>Overdue</strong>, plants due today say <strong>Water today</strong>, and everything else shows how many days you have left. Tap the droplet on any row after watering and the dates roll forward automatically.</p>
+<h2>Typical watering rhythms</h2>
+<ul><li><strong>Every 3–5 days:</strong> ferns, peace lily, calathea, fittonia — moisture lovers.</li>
+<li><strong>Every 7 days:</strong> monstera, pothos, philodendron, fiddle leaf fig, spider plant.</li>
+<li><strong>Every 10–14 days:</strong> snake plant, rubber plant, dracaena, hoya.</li>
+<li><strong>Every 21+ days:</strong> succulents, cacti, ZZ plant, ponytail palm.</li></ul>
+<p>These are starting points, not rules. A plant in bright light in a terracotta pot dries far faster than the same plant in a shady corner in plastic. Use the chart as a reminder to <em>check</em>, then let the soil decide: if the top two inches are still damp, wait.</p>
+<h2>Frequently asked questions</h2>
+<h3>Is the watering schedule really free?</h3><p>Yes. Build, print and download as many charts as you like. Downloads show one ad first, which keeps the tool free.</p>
+<h3>Does my plant list get uploaded?</h3><p>No. Everything is stored in your browser's local storage on your own device.</p>
+<h3>Can I use it for outdoor plants?</h3><p>Absolutely — add beds, herbs, tomatoes or balcony pots with their own rhythms and locations.</p>
+</section>
+<div class="ad-row"><div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div></div>
+</main>
+<div id="gateModal" class="modal" hidden role="dialog" aria-modal="true" aria-label="Download">
+<div class="modal-card"><h2>Your chart is ready</h2>
+<p>Step 1 opens one ad in a new tab. Come back here and Step 2 downloads your file.</p>
+<button type="button" id="gateStep1" class="primary">Step 1 — Open ad &amp; continue</button>
+<button type="button" id="gateStep2" disabled class="disabled">Step 2 — Download now</button>
+<button type="button" id="gateClose" class="ghost">Cancel</button></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="assets/app.js"></script><footer><p><strong>LeafLedger</strong> — free printable plant watering schedules.</p>
+<p><a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+<p class="small">Watering needs vary with light, pot size, soil and season — always check soil moisture before watering.</p></footer>
+<script src="assets/theme.js"></script><script src="assets/ads.js" defer></script></body></html>
